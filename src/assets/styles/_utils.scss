@@ -1,0 +1,179 @@
+.p-5 {
+  padding: 5px;
+}
+
+.p-10 {
+  padding: 10px;
+}
+
+.p-20 {
+  padding: 20px;
+}
+
+.p-30 {
+  padding: 30px;
+}
+
+.mr-5 {
+  margin-right: 5px;
+}
+
+.mr-15 {
+  margin-right: 15px;
+}
+
+.m-10 {
+  margin: 10px;
+}
+
+.m-20 {
+  margin: 20px;
+}
+
+.mb-10 {
+  margin-bottom: 10px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.my-30 {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  width: 100%;
+}
+
+.calc {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+}
+
+.filters {
+  gap: 10px;
+  button {
+    cursor: pointer;
+    &.active {
+      background-color: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+  }
+}
+
+.todo-stats {
+  width: 100%;
+  background-color: var(--bg-card);
+  border-radius: 8px;
+  margin-bottom: 10px;
+
+  .progress-bar-container {
+    width: 100%;
+    height: 10px;
+    background-color: var(--border-color);
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    background-color: var(--primary);
+    transition: width 0.4s ease-in-out;
+  }
+
+  .fw-bold {
+    font-weight: bold;
+  }
+}
+.search-bar {
+  position: relative;
+  width: 100%;
+
+  input {
+    width: 100%;
+    border: 1px solid var(--gray-2);
+    transition: border-color 0.3s;
+
+    &:focus {
+      border-color: var(--primary);
+      outline: none;
+    }
+  }
+}
+
+.btn-danger {
+  background-color: #eb4d4b;
+  color: white;
+  border: 2px solid #eb4d4b;
+}
+
+.text-danger {
+  color: #eb4d4b;
+  font-weight: bold;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-card {
+  background-color: var(--bg-card, white);
+  color: var(--text-color);
+  border-radius: 15px;
+  box-shadow: var(--box-shadow);
+  max-width: 400px;
+  width: 90%;
+  padding: 20px;
+  text-align: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.list-toolbar {
+  gap: 10px;
+
+  .search-input {
+    width: 100%;
+  }
+
+  .sort-select {
+    padding: 10px;
+    border: 1px solid var(--gray-2);
+    border-radius: 4px;
+    background-color: white;
+    font-family: var(--font-family);
+    cursor: pointer;
+    outline: none;
+
+    &:focus {
+      border-color: var(--primary);
+    }
+  }
+}

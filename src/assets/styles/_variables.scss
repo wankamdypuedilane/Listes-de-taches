@@ -1,0 +1,23 @@
+:root {
+  --primary: #e55039;
+  --secondary: #4a69bd;
+  --gray-1: #20232a;
+  --gray-2: #efefef;
+  --bg-body: #efefef;
+  --bg-card: #ffffff;
+  --input-bg: #ffffff;
+  --border-color: #dfdfdf;
+  --font-family: "Montserrat", sans-serif;
+  --box-shadow: 0 6px 9px 0 rgb(0 0 0 / 15%);
+  --box-shadow-nav: rgb(0 0 0 / 22%) 0 2px 18px 0;
+  --text-color: #444;
+}
+
+[data-theme="dark"] {
+  --bg-body: #1a1a2e;
+  --bg-card: #16213e;
+  --text-color: #eaeaea;
+  --input-bg: #0f3460;
+  --border-color: #533483;
+  --box-shadow: 0 6px 15px 0 rgb(0 0 0 / 50%);
+}
